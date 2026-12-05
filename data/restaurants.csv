@@ -1,0 +1,16 @@
+destination,area_hint,restaurant_type,meal_type,price_band,cuisine_tags,recommendation_note,data_status
+Ooty,Town centre,South Indian vegetarian,Breakfast / lunch,Low,"idli,dosa,meals,vegetarian",Search current nearby listings and check hours,Category suggestion only; not a verified business
+Ooty,Town centre,Local bakery / cafe,Snack / tea,Low-Medium,"tea,bakery,snacks,cafe",Good for a short break; verify current listing,Category suggestion only; not a verified business
+Ooty,Lake area,Family restaurant,Lunch / dinner,Medium,"family,meals,multi-cuisine",Search current map listings near Ooty Lake,Category suggestion only; not a verified business
+Ooty,Charing Cross area,South Indian restaurant,Breakfast / dinner,Low-Medium,"south indian,vegetarian,breakfast","Check current reviews, menu and hours",Category suggestion only; not a verified business
+Ooty,Coonoor Road area,Cafe,Snack / lunch,Medium,"cafe,coffee,snacks",Verify distance and current opening hours,Category suggestion only; not a verified business
+Kodaikanal,Lake area,South Indian vegetarian,Breakfast / lunch,Low-Medium,"idli,dosa,meals,vegetarian",Search current map listings near the lake,Category suggestion only; not a verified business
+Kodaikanal,Seven Roads area,Cafe / bakery,Snack / tea,Low-Medium,"coffee,bakery,cafe,snacks",Verify current listing and hours,Category suggestion only; not a verified business
+Kodaikanal,Town centre,Family restaurant,Lunch / dinner,Medium,"family,multi-cuisine,meals",Check current reviews and menu prices,Category suggestion only; not a verified business
+Kodaikanal,Laws Ghat Road area,Vegetarian restaurant,Breakfast / dinner,Low-Medium,"vegetarian,south indian,meals",Search near accommodation,Category suggestion only; not a verified business
+Kodaikanal,Observatory Road area,Cafe,Snack / lunch,Medium,"cafe,coffee,light meals",Check exact distance from attractions,Category suggestion only; not a verified business
+Coimbatore,Gandhipuram,South Indian vegetarian,Breakfast / lunch,Low-Medium,"idli,dosa,meals,vegetarian",Search current map listings,Category suggestion only; not a verified business
+Coimbatore,RS Puram,Cafe,Coffee / snack,Medium,"cafe,coffee,bakery,snacks",Check current listing and hours,Category suggestion only; not a verified business
+Coimbatore,Town Hall,Local meals restaurant,Lunch / dinner,Low,"meals,south indian,budget",Verify current prices and opening hours,Category suggestion only; not a verified business
+Coimbatore,Race Course,Family restaurant,Lunch / dinner,Medium-High,"family,multi-cuisine,dining",Check current menu and location,Category suggestion only; not a verified business
+Coimbatore,Peelamedu,Food court / casual dining,Lunch / dinner,Medium,"food court,quick bites,multi-cuisine",Verify current outlets and hours,Category suggestion only; not a verified business

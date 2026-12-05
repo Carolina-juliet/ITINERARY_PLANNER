@@ -1,0 +1,17 @@
+from_location,to_location,transport_mode,route_notes,departure_time_local,estimated_duration_hours,estimated_fare_inr,arrival_time_local,schedule_status,data_status
+Coimbatore,Ooty,Intercity bus,"Check current operator, boarding point and service availability",,3.5-5.0,Check current fare,,Not live; verify operator timetable,Indicative duration only; traffic varies
+Coimbatore,Ooty,Train plus road transfer,Check rail connection to a suitable foothill station and onward road transfer,,Varies,Check current fare,,Not live; verify railway timetable,No direct Coimbatore-Ooty train is assumed
+Ooty,Doddabetta Peak,Taxi / local cab,Local road transfer; confirm availability and fare locally,,0.5-1.0,Quote locally,,No timetable supplied,Indicative duration only
+Ooty,Ooty Lake,Walk / local taxi,Depends on hotel or previous stop,,0.1-0.5,Walking free; taxi quote locally,,No timetable supplied,Indicative duration only
+Ooty,Pykara Lake,Local bus / taxi,Check local bus service and last return before travel,,0.75-1.5,Check locally,,Not live; verify locally,Service frequency may vary
+Ooty,Botanical Garden,Walk / local bus / taxi,Choose based on starting point,,0.1-0.5,Check locally,,No timetable supplied,Indicative duration only
+Coimbatore,Kodaikanal,Intercity bus,Verify whether a direct service or connection is available,,4.0-6.0,Check current fare,,Not live; verify operator timetable,Indicative duration only
+Coimbatore,Kodaikanal,Train plus bus/taxi,Train to a suitable railhead followed by road transfer; verify connection,,Varies,Check current fare,,Not live; verify railway and bus timetables,No guaranteed connection implied
+Kodaikanal,Kodaikanal Lake,Walk / local taxi,Depends on accommodation location,,0.1-0.5,Walking free; taxi quote locally,,No timetable supplied,Indicative duration only
+Kodaikanal,Pillar Rocks,Local taxi / local bus,Confirm local service and return options,,0.5-1.0,Check locally,,Not live; verify locally,Indicative duration only
+Kodaikanal,Mannavanur Lake,Taxi / hired vehicle,Check road and weather conditions,,1.0-1.5,Quote locally,,No fixed public timetable supplied,Indicative duration only
+Kodaikanal,Coaker's Walk,Walk,Central area; depends on starting point,,0.1-0.4,Free,,No timetable supplied,Indicative duration only
+Coimbatore,Marudhamalai Temple,City bus / taxi,"Check current city bus route, stop and frequency",,0.5-1.25,Check current fare,,Not live; verify local transit source,Indicative duration only
+Coimbatore,Perur Temple,City bus / taxi,"Check current city bus route, stop and frequency",,0.3-1.0,Check current fare,,Not live; verify local transit source,Indicative duration only
+Coimbatore,Adiyogi Shiva Statue,Bus plus last-mile / taxi,Verify current bus service and last-mile transfer,,1.0-1.75,Check current fare,,Not live; verify locally,Indicative duration only
+Coimbatore,Kovai Kutralam,Taxi / permitted transport,"Check entry permission, operating days and transport access",,1.0-1.5,Quote locally; entry separate,,Not live; verify visitor authority,Access can be restricted

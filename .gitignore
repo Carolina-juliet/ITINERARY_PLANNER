@@ -1,0 +1,10 @@
+
+venv/
+env/
+Scripts/
+Lib/
+share/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
